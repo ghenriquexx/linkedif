@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LinkedIF | Login e Cadastro - Aluno</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">    
+
+    <link rel="stylesheet" href="/LinkDif/Home/Styles/stayle.css"> 
+    <link rel="stylesheet" href="/LinkDif/Home/Styles/Cad_styles.css">
+    
+</head>
+<body class="auth-page" data-theme="light">
+    
+   <button class="theme-toggle-btn" id="theme-toggle" type="button" aria-label="Alternar Modo Claro ou Escuro">
+        <i class="fas fa-sun"></i> 
+        Tema
+    </button>
+    
+    <div class="auth-container">
+        <div class="auth-header">
+            <a href="/LinkDif/Home/index.html" class="logo">
+                <i class="fas fa-network-wired"></i> Linkd<span>IF</span>
+            </a>
+            <h2 id="auth-title">Faça Login</h2>
+            <p id="auth-subtitle">Acesse o ambiente de projetos e rede institucional.</p>
+        </div>
+
+        <form id="login-form" class="auth-form active">
+            
+            <button type="button" class="auth-google-btn" id="google-login-btn">
+                <i class="fab fa-google"></i> Entrar com Google
+            </button>
+            
+            <div class="separator">ou</div>
+            
+            <div class="form-group" id="login-email-group">
+                <label for="login-email">E-mail ou Usuário</label>
+                <input type="email" id="login-email" placeholder="seu.nome@aluno.ifpi.edu.br" required 
+                        pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$">
+                <span class="error-message" id="login-email-error">Formato de e-mail inválido.</span>
+            </div>
+            
+            <div class="form-group" id="login-password-group">
+                <label for="login-password">Senha</label>
+                <div class="password-input-wrapper">
+                    <input type="password" id="login-password" placeholder="Mínimo 6 caracteres" minlength="6" required>
+                    <i class="fas fa-eye toggle-password" data-target="login-password"></i>
+                </div>
+                <span class="error-message" id="login-password-error">Senha incorreta.</span>
+            </div>
+            
+            <div class="checkbox-group">
+                <div class="remember-me">
+                    <input type="checkbox" id="remember-me">
+                    <label for="remember-me">Lembrar-me</label>
+                </div>
+                <a href="#" style="color:var(--text-secondary);">Esqueci minha senha</a>
+            </div>
+
+            <label for="Usuario">Entrar Como:</label>
+
+            <div class="seletor">
+                <div class="deslizante" id="indicador"></div>
+                <button class="opcao selecionado" onclick="moverBarra(this)">Aluno</button>
+                <button class="opcao" onclick="moverBarra(this)"></a>Professor</button>
+            </div>
+
+           <script src="Scripts/Usuario.js"></script>
+
+            <button type="submit" class="auth-submit-btn" id="login-submit-btn" disabled>Entrar</button>
+
+        </form>
+
+        <form id="Fot-Perfil">
+            <div>
+                
+            </div>
+        </form>
+
+        <form id="register-form" class="auth-form">
+            <div class="form-group" id="register-name-group">
+                <label for="register-name">Nome Completo</label>
+                <input type="text" id="register-name" placeholder="Ex: Maria da Silva" required>
+                <span class="error-message" id="register-name-error">O nome é obrigatório.</span>
+            </div>
+
+            <div class="form-group" id="register-name-group">
+                <label for="register-name">Idade</label>
+                <input type="text" id="register-name" placeholder="Ex: 17 " required>
+                <span class="error-message" id="register-name-error">A idade é obrigatório.</span>
+            </div>
+
+            <div class="form-group" id="register-name-group">
+                <label for="register-name">Registro Geral - CPF</label>
+                <input type="text" id="register-name" placeholder="Ex: 000.000.000-00" required>
+                <span class="error-message" id="register-name-error">O CPF é obrigatório.</span>
+            </div>
+
+            <div class="form-group" id="register-name-group">
+                <label for="register-name">Curso</label>
+                <input type="text" id="register-name" placeholder="Ex: Informática" required>
+            
+
+                <label for="Periódo">Coloque o ano que está cursando:</label>
+                <select id="Turma" name="Turma">
+                    <option value="1° Ano">1° Ano</option>
+                    <option value="1° Ano A">1° Ano A</option>
+                    <option value="1° Ano B">1° Ano B</option>
+                    <option value="1° Ano C">1° Ano C</option>
+                    <option value="1° Ano D">1° Ano D</option>
+                    <option value="1° Ano E">1° Ano E</option>
+                    <option value="1° Ano F">1° Ano F</option>
+                    <option value="1° Ano G">1° Ano G</option>
+                    <option value="1° Ano H">1° Ano H</option>
+                    <option value="1° Ano I">1° Ano I</option>
+                    <option value="2° Ano">2° Ano</option>
+                    <option value="2° Ano A">2° Ano A</option>
+                    <option value="2° Ano B">2° Ano B</option>
+                    <option value="2° Ano C">2° Ano C</option>
+                    <option value="2° Ano D">2° Ano D</option>
+                    <option value="2° Ano E">2° Ano E</option>
+                    <option value="2° Ano F">2° Ano F</option>
+                    <option value="2° Ano G">2° Ano G</option>
+                    <option value="2° Ano H">2° Ano H</option>
+                    <option value="2° Ano I">2° Ano I</option>
+                    <option value="3° Ano">3° Ano</option>
+                    <option value="3° Ano A">3° Ano A</option>
+                    <option value="3° Ano B">3° Ano B</option>
+                    <option value="3° Ano C">3° Ano C</option>
+                    <option value="3° Ano D">3° Ano D</option>
+                    <option value="3° Ano E">3° Ano E</option>
+                    <option value="3° Ano F">3° Ano F</option>
+                    <option value="3° Ano G">3° Ano G</option>
+                    <option value="3° Ano H">3° Ano H</option>
+                    <option value="3° Ano I">3° Ano I</option>
+                </select>
+                <span class="error-message" id="register-name-error">O Curso é obrigatório.</span>
+            </div>
+            
+            <div class="form-group" id="register-email-group">
+                <label for="register-email">E-mail Institucional</label>
+                <input type="email" id="register-email" placeholder="seu.nome@aluno.ifpi.edu.br" required
+                        pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$">
+                <span class="error-message" id="register-email-error">Formato de e-mail inválido ou já cadastrado.</span>
+            </div>
+            
+            <div class="form-group" id="register-password-group">
+                <label for="register-password">Crie uma Senha</label>
+                <div class="password-input-wrapper">
+                    <input type="password" id="register-password" placeholder="Mínimo 6 caracteres (letras e números)" minlength="6" required>
+                    <i class="fas fa-eye toggle-password" data-target="register-password"></i>
+                </div>
+                <span class="error-message" id="register-password-error">A senha deve ter no mínimo 6 caracteres.</span>
+            </div>
+            
+            <div class="form-group" id="confirm-password-group">
+                <label for="confirm-password">Confirmar Senha</label>
+                <div class="password-input-wrapper">
+                    <input type="password" id="confirm-password" placeholder="Repita a senha acima" minlength="6" required>
+                    <i class="fas fa-eye toggle-password" data-target="confirm-password"></i>
+                </div>
+                <span class="error-message" id="confirm-password-error">A confirmação de senha não confere.</span>
+            </div>
+            
+            <div class="checkbox-group" style="margin-top: 5px;">
+                <div class="remember-me">
+                    <input type="checkbox" id="accept-terms" required>
+                    <label for="accept-terms">Eu aceito os <a href="#">Termos de Uso</a> e <a href="#">Política de Privacidade</a></label>
+                </div>
+            </div>
+
+            <button type="submit" class="auth-submit-btn" id="register-submit-btn" disabled>Criar Conta</button>
+        </form>
+
+        <div class="auth-footer-links">
+            <span id="toggle-message">Novo no Linkedif?</span>
+            <a href="#" id="toggle-auth-mode">Crie sua conta</a>
+        </div>
+    </div>
+    
+    <script src="Scripts/Cadastros.js"></script>
+</body>
+</html>
